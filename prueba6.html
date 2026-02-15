@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Analizador de Género </title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+            background-color: #f2f2f2;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 8px;
+        }
+
+        .hombre {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        .mujer {
+            background-color: #e91e63;
+            color: white;
+        }
+
+        #resultado {
+            margin-top: 30px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>¿Cuál es tu género? </h1>
+
+    <button class="hombre" onclick="analizar('hombre')">Hombre</button>
+    <button class="mujer" onclick="analizar('mujer')">Mujer</button>
+
+    <div id="resultado"></div>
+
+    <script>
+        function analizar(genero) {
+            const resultado = document.getElementById("resultado");
+
+            resultado.innerHTML = "Analizando... ";
+            
+            setTimeout(() => {
+                if (genero === "hombre") {
+                    resultado.innerHTML = "Resultado: Infiel , Perro , Maldito, Idiota, ";
+                } else {
+                    resultado.innerHTML = "Resultado: Fiel, Inalcanzable , Perfecta ";
+                }
+            }, 2000);
+        }
+    </script>
+
+</body>
+</html>
